@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Inter', system-ui, -apple-system, sans-serif;
+    background-color: #040812;
+    color: #f8fafc;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Rajdhani', 'Inter', system-ui, sans-serif;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Floodlit Cricket Stadium Turf + Golden Boundary Backdrop */
+.bg-stadium {
+  background-color: #040812;
+  background-image:
+    radial-gradient(ellipse 85% 48% at 50% -12%, rgba(16, 185, 129, 0.16), transparent 68%),
+    radial-gradient(ellipse 65% 40% at 15% 15%, rgba(245, 158, 11, 0.14), transparent 60%),
+    radial-gradient(ellipse 65% 40% at 88% 12%, rgba(56, 189, 248, 0.12), transparent 60%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(16, 185, 129, 0.025) 0px,
+      rgba(16, 185, 129, 0.025) 48px,
+      transparent 48px,
+      transparent 96px
+    ),
+    linear-gradient(to bottom, #040812 0%, #071224 45%, #040812 100%);
+}
+
+@keyframes gavelStamp {
+  0% {
+    opacity: 0;
+    transform: scale(1.9) rotate(-14deg);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(0.95) rotate(-6deg);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1) rotate(-8deg);
+  }
+}
+
+.animate-gavel {
+  animation: gavelStamp 0.42s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes bidPop {
+  0% {
+    transform: scale(0.96);
+  }
+  50% {
+    transform: scale(1.04);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+.animate-bid-pop {
+  animation: bidPop 0.25s ease-out;
+}
+
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.5);
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(16, 185, 129, 0.35);
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(245, 158, 11, 0.65);
+}
